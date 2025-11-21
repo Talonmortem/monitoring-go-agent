@@ -1,0 +1,8 @@
+{
+    "host": "http://localhost",
+    "hostname": "my-server",
+    "port": 8090,
+    "secret_key": "123",
+    "interval": 30,
+    "services": ["docker", "ssh-tunel"]
+}
